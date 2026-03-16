@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Descarte - Denunciar Descarte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <nav class="menu">
+      <a href="index.html">Consultar Pontos</a>
+      <a href="coleta.html">Solicitar Coleta</a>
+      <a href="denuncia.html">Denunciar Descarte</a>
+    </nav>
+  </header>
+
+  <main class="center-page">
+    <section class="form-box denuncia-box">
+      <h1>Formulário de Denúncia</h1>
+
+      <form id="form-denuncia">
+        <label for="local">Local do Descarte</label>
+        <input type="text" id="local" required />
+
+        <label for="tipo">Tipo de Resíduo</label>
+        <input type="text" id="tipo" required />
+
+        <label for="imagem">Adicionar Imagem</label>
+        <input type="file" id="imagem" />
+
+        <div class="button-row">
+          <button type="submit">ENVIAR</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
